@@ -17,7 +17,7 @@ public class Client extends Thread {
         "line dancing"
     };
 
-    // Constructor: sets the client's name when created
+    // sets the client's name when created
     public Client(String name) {
         this.name = name;
     }
