@@ -10,19 +10,26 @@ package git.inclass3;
 public class InClass3
 {
        public static void main(String[] args) {
-        Client[] clients = {
-            new Client("Peter"),
-            new Client("Paula")
-        };
+    //  an array of Client objects and their name
+    Client[] clients = {
+        new Client("Peter"),
+        new Client("Paula")
+    };
 
-        // Start each client's activity thread
-        for (Client client : clients) {
-            client.start();
-        }
-
-        LittleGirl littleGirl = new LittleGirl(clients);
-        Bakery bakery = new Bakery(littleGirl);
-        bakery.start();
+    // Start each client's thread and begin their  dutites
+    for (Client client : clients) {
+        client.start(); 
     }
+
+    // Created a LittleGirl object, passing the array of clients 
+    LittleGirl littleGirl = new LittleGirl(clients);
+
+    // Created a Bakery object 
+    Bakery bakery = new Bakery(littleGirl);
+
+    // Start the Bakery thread
+    bakery.start();
 }
+    }
+
 
