@@ -3,7 +3,7 @@ package git.inclass3;
 import java.util.Random;
 
 
-// Bakery class extends Thread to simulate bread baking
+// Bakery class extends Thread to simulate baking the bread
 public class Bakery extends Thread {
 
     // Reference to the delivery person (LittleGirl)
